@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-2563eb?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-2563eb?style=flat-square" />
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D18.0.0-0ea5e9?style=flat-square" />
   <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-0-16a34a?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-3178c6?style=flat-square" />

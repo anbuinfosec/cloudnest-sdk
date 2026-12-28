@@ -6,7 +6,17 @@ import readline from 'node:readline/promises';
 import { CloudNestClient } from './index.js';
 import type { UploadMode } from './types.js';
 
-const VERSION = '1.0.0';
+function readPackageVersion(): string {
+  try {
+    const pkgPath = new URL('../package.json', import.meta.url);
+    const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8')) as { version?: string };
+    return pkg.version || '0.0.0';
+  } catch {
+    return '0.0.0';
+  }
+}
+
+const VERSION = readPackageVersion();
 const CONFIG_PATH = path.join(os.homedir(), '.cloudnestrc');
 
 // ============================================================================
