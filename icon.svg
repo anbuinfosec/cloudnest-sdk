@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="CloudNest">
+  <defs>
+    <linearGradient id="cn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="cn-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.96" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#cn-bg)" />
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" />
+  <path
+    d="M39 87h48.5C97.16 87 105 79.39 105 70c0-8.65-6.64-15.8-15.22-16.82C86.78 40.98 75.7 32 62.5 32 48.27 32 36.6 42.6 34.77 56.28 26.44 58.02 20 65.28 20 74c0 9.94 8.51 13 19 13Z"
+    fill="url(#cn-cloud)"
+  />
+  <path
+    d="M64 49 48.5 64.5h9.5V80h12V64.5h9.5L64 49Z"
+    fill="#2563eb"
+  />
+</svg>

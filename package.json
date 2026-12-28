@@ -1,0 +1,64 @@
+{
+  "name": "cloudnest-sdk",
+  "version": "1.1.2",
+  "description": "Official zero-dependency Node.js SDK & CLI for CloudNest. Upload and download files up to 100 GB with direct speed bypass, streaming proxy, parallel chunks, live colored progress bars, and full API coverage.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "cloudnest": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Mohammad Alamin <https://github.com/anbuinfosec>",
+  "homepage": "https://cloudnest.anbuinfosec.com.bd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anbuinfosec/cloudnest-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anbuinfosec/cloudnest-sdk/issues"
+  },
+  "keywords": [
+    "cloudnest",
+    "cloudnest-sdk",
+    "anbusoft",
+    "nodejs",
+    "typescript",
+    "cli",
+    "file-upload",
+    "large-file-upload",
+    "cloud-storage",
+    "file-sharing",
+    "streaming-upload",
+    "parallel-upload",
+    "upload-progress",
+    "100gb",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.7.3"
+  }
+}
